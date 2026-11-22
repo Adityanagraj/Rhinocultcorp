@@ -59,8 +59,12 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${fraunces.variable} ${shrikhand.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <head>
+        {/* Meta Pixel Code */}
         <MetaPixel />
+        {/* End Meta Pixel Code */}
+      </head>
+      <body className="min-h-full flex flex-col">
         {children}
         <WhatsAppButton />
       </body>
