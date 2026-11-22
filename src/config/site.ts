@@ -17,7 +17,8 @@ export const site = {
     "employee gifts",
     "client gifts",
   ],
-  url: "https://example.com",
+  url: "https://corporate.rhinocult.com",
+  metaPixelId: "1128207440033213",
 
   // Contact details (placeholders)
   email: "info@rhinocult.com",
