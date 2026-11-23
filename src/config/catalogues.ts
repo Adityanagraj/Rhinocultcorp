@@ -14,7 +14,7 @@
 export type Catalogue = {
   title: string;
   description: string;
-  /** Short label shown on the thumbnail, e.g. "2026 · PDF". */
+  /** Short label shown on the thumbnail, e.g. "2027 · PDF". */
   badge: string;
   driveUrl: string;
   accent: "brand" | "cyan" | "violet";

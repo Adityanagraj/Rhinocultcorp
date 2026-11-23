@@ -21,7 +21,7 @@ export const site = {
   metaPixelId: "1128207440033213",
 
   // Contact details (placeholders)
-  email: "info@rhinocult.com",
+  email: "rhinocultcorporate@gmail.com",
   phone: "+91 63629 90365",
   address: "1838, JAYAMAHAL, TALUK OFFICE ROAD, OPPOSITE TO DEEPASRI HOSTEL, Nelamangala, Bengaluru Rural, Karnataka, 562123",
 
